@@ -1,0 +1,72 @@
+/* Posts do blog (layouts/post.njk) */
+.post-narrow { max-width: 740px; margin: 0 auto; padding: 0 24px; }
+.post-head { padding: 48px 0 8px; }
+.post-head h1 { font-size: 36px; font-weight: 800; letter-spacing: -1px; line-height: 1.18; color: var(--n900); margin: 6px 0 18px; }
+.post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 13px; color: var(--n600); padding-bottom: 22px; border-bottom: 1px solid #ECECEC; }
+.post-meta .av { width: 32px; height: 32px; border-radius: 50%; background: var(--primary); flex-shrink: 0; }
+.post-meta a { color: var(--n900); font-weight: 700; }
+.post-meta .dot { color: var(--n300); }
+
+.post-body { padding-top: 28px; padding-bottom: 56px; }
+.post-body p { font-size: 16px; color: #3F3F46; line-height: 1.78; margin-bottom: 20px; }
+.post-body h2 { font-size: 26px; font-weight: 800; letter-spacing: -0.5px; line-height: 1.25; margin: 52px 0 16px; color: var(--n900); scroll-margin-top: 80px; }
+.post-body h3 { font-size: 19px; font-weight: 800; line-height: 1.35; margin: 32px 0 12px; color: var(--n900); scroll-margin-top: 80px; }
+.post-body ul, .post-body ol { margin: 0 0 22px; padding-left: 22px; }
+.post-body li { font-size: 16px; color: #3F3F46; line-height: 1.72; margin-bottom: 9px; }
+.post-body li::marker { color: var(--primary); font-weight: 700; }
+.post-body a { color: var(--primary); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.post-body strong { color: var(--n900); }
+.post-body code { font-size: 14px; background: #F1F5F9; padding: 2px 6px; border-radius: 6px; }
+.post-body pre { background: #0F172A; color: #E2E8F0; border-radius: 14px; padding: 18px 20px; overflow-x: auto; margin: 0 0 22px; font-size: 14px; line-height: 1.6; }
+.post-body pre code { background: none; padding: 0; color: inherit; }
+
+/* Resposta direta logo abaixo do H1 */
+.post-answer { font-size: 18px !important; line-height: 1.65 !important; color: var(--n900) !important; font-weight: 500; }
+.post-checked { font-size: 13px !important; color: var(--n600) !important; background: #F1F5F9; border-radius: 10px; padding: 10px 14px; display: inline-block; }
+
+/* Caixas */
+.post-box { border-radius: 16px; padding: 20px 22px; margin: 6px 0 26px; background: #EEF0FF; border: 1px solid #DDE1FF; }
+.post-box.alerta { background: #FEF2F2; border-color: #FECACA; }
+.post-box.exemplo { background: #F8FAFC; border-color: #E2E8F0; }
+.post-box .t { font-weight: 800; color: var(--n900); font-size: 15px; margin-bottom: 6px; display: block; }
+.post-box p, .post-box li { font-size: 15px; margin-bottom: 8px; }
+.post-box p:last-child, .post-box ul:last-child, .post-box ol:last-child { margin-bottom: 0; }
+
+/* Tabelas */
+.table-wrap { overflow-x: auto; margin: 6px 0 28px; border: 1px solid #ECECEC; border-radius: 14px; }
+.post-body table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 560px; }
+.post-body th { text-align: left; padding: 12px 14px; font-size: 11.5px; font-weight: 800; color: var(--n600); background: #F8FAFC; border-bottom: 1px solid #E2E8F0; text-transform: uppercase; letter-spacing: .02em; }
+.post-body td { padding: 12px 14px; border-bottom: 1px solid #F1F5F9; color: #3F3F46; vertical-align: top; line-height: 1.55; }
+.post-body tr:last-child td { border-bottom: 0; }
+.post-body td:first-child strong { white-space: nowrap; }
+.post-body td.ok { color: #15803D; font-weight: 700; }
+.post-body td.nao { color: #B91C1C; font-weight: 700; }
+
+/* Imagens */
+.post-body figure { margin: 8px 0 30px; }
+.post-body figure img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid #E2E8F0; }
+.post-body figcaption { font-size: 13px; color: var(--n600); line-height: 1.5; margin-top: 10px; }
+
+/* Números em destaque */
+.post-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 6px 0 26px; }
+.post-stats div { background: #0F172A; color: #fff; border-radius: 14px; padding: 16px; }
+.post-stats b { display: block; font-size: 26px; font-weight: 800; color: #22D3EE; line-height: 1.1; }
+.post-stats span { font-size: 13px; color: #CBD5E1; line-height: 1.4; display: block; margin-top: 6px; }
+
+/* Chamada no meio do texto */
+.post-cta { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; background: #0F172A; border-radius: 18px; padding: 22px 24px; margin: 34px 0; }
+.post-cta p { color: #fff !important; margin: 0 !important; font-weight: 600; font-size: 16px !important; max-width: 40ch; }
+.post-cta a.pill-btn { text-decoration: none; color: #fff; }
+
+/* Leia também */
+.post-related { border-top: 1px solid #ECECEC; padding-top: 28px; margin-top: 44px; }
+.post-related .t { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--n600); margin-bottom: 12px; display: block; }
+.post-related ul { list-style: none; padding: 0; margin: 0; }
+.post-related li { margin-bottom: 10px; }
+
+@media (max-width: 700px) {
+  .post-head h1 { font-size: 28px; }
+  .post-body h2 { font-size: 23px; }
+  .post-answer { font-size: 17px !important; }
+  .post-stats { grid-template-columns: 1fr; }
+}

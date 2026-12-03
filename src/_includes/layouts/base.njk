@@ -34,6 +34,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css">
+{%- if postCss %}
+<link rel="stylesheet" href="/assets/css/post.css">
+{%- endif %}
 {%- if components %}
 <link rel="stylesheet" href="/assets/css/components.css">
 {%- endif %}
@@ -46,7 +49,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <script type="application/ld+json">{{ s | safe }}</script>
 {%- endfor %}
 {%- else %}
-{{ { url: page.url, breadcrumbs: breadcrumbs, service: service, faq: faq, extra: schemaExtra } | pageSchemas(site) | safe }}
+{{ { url: page.url, breadcrumbs: breadcrumbs, service: service, faq: faq, extra: schemaExtra, ogType: ogType, h1: h1, description: description, published: published, updated: updated, ogImage: ogImage } | pageSchemas(site) | safe }}
 {%- endif %}
 </head>
 <body>

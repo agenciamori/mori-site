@@ -1,0 +1,254 @@
+---
+layout: layouts/base.njk
+components: true
+permalink: /ferramentas/placa-avaliacao-google/
+updated: 2026-12-03
+keyword: QR code de avaliação do Google
+title: "QR code de avaliação do Google: placa grátis | Mori"
+description: "Crie grátis o QR code de avaliação do Google numa placa pronta para imprimir. Cole o link do seu perfil, escolha a cor e salve em PDF em 1 minuto."
+breadcrumbs:
+  - { name: "Placa de avaliação do Google", url: "/ferramentas/placa-avaliacao-google/" }
+whatsappMsg: "Olá! Criei a placa de avaliação do Google no site da Mori e quero comparar minhas avaliações com as dos concorrentes."
+faqTitle: "Dúvidas sobre o QR code de avaliação"
+faq:
+  - q: "A placa de avaliação é grátis?"
+    a: "É. Você não precisa se cadastrar nem deixar contato. O QR code é gerado no seu próprio navegador, e o link que você cola não é enviado para a Mori."
+  - q: "Onde eu encontro o link de avaliação do Google?"
+    a: "No computador, abra o seu Perfil da Empresa no Google (o antigo Google Meu Negócio), clique em Ler avaliações e depois em Receba mais avaliações. O Google mostra o link curto e o QR code. Pelo celular, o QR code não é gerado, só o link."
+  - q: "Posso escrever na placa que quero 5 estrelas?"
+    a: "Não é uma boa ideia. A política do Google proíbe influenciar o conteúdo da avaliação e pedir avaliação só para clientes satisfeitos. Por isso a placa pergunta como foi o atendimento, sem sugerir a nota."
+  - q: "Posso dar desconto ou brinde para quem avaliar?"
+    a: "Não. Oferecer qualquer vantagem em troca de avaliação viola a política do Google e pode levar à remoção das avaliações. A placa funciona sem incentivo: o que aumenta a resposta é pedir para todos, logo depois do atendimento."
+  - q: "Qual tamanho devo imprimir?"
+    a: "A placa foi feita no tamanho A5 (14,8 x 21 cm), que cabe nos displays de acrílico de balcão. Se a sua impressora só tem A4, escolha ajustar à página. O QR continua legível."
+ctaFinal:
+  title: "Quantas avaliações faltam para você passar o concorrente?"
+  text: "A placa ajuda a pedir. A gestão de avaliações da Mori cuida do processo inteiro: pedido, resposta e comparação com quem está à sua frente no Google Maps."
+  button: "Comparar minhas avaliações →"
+schemaExtra:
+  - "@type": WebApplication
+    name: "Placa de avaliação do Google com QR code"
+    url: "https://agenciamori.com.br/ferramentas/placa-avaliacao-google/"
+    description: "Gerador gratuito de placa para imprimir com o QR code de avaliação do Perfil da Empresa no Google."
+    applicationCategory: "BusinessApplication"
+    operatingSystem: "Qualquer navegador"
+    inLanguage: "pt-BR"
+    isAccessibleForFree: true
+    offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" }
+    provider: { "@id": "https://agenciamori.com.br/#organizacao" }
+pageCss: |
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap');
+  .pl-hero { padding: 56px 0 8px; }
+  .pl-hero h1 { font-size: 34px; font-weight: 800; letter-spacing: -1px; line-height: 1.2; color: var(--n900); max-width: 24ch; margin-bottom: 16px; }
+  .pl-hero .lead { font-size: 16.5px; color: var(--n600); line-height: 1.65; max-width: 66ch; }
+  .pl-hero .conferido { font-size: 12.5px; color: var(--n600); margin-top: 12px; }
+  #ferramenta { padding: 28px 0 64px; }
+  .pl-grid { display: flex; gap: 36px; align-items: flex-start; justify-content: center; flex-wrap: wrap; background: #F1F5F9; border-radius: var(--radius-lg); padding: 36px 28px; }
+  .pl-painel { width: 340px; max-width: 100%; background: #fff; border-radius: 16px; padding: 26px; box-shadow: 0 4px 24px rgba(15,23,42,.08); }
+  .pl-painel h2 { font-size: 19px; font-weight: 800; margin-bottom: 4px; }
+  .pl-painel label { display: block; font-size: 13px; font-weight: 600; margin: 16px 0 6px; color: #0F172A; }
+  .pl-painel input[type=text], .pl-painel select { width: 100%; font: inherit; font-size: 14px; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 10px; background: #fff; color: #0F172A; }
+  .pl-painel input:focus, .pl-painel select:focus { outline: 2px solid var(--primary); border-color: transparent; }
+  .pl-painel .dica { font-size: 12px; color: #64748B; margin-top: 6px; line-height: 1.45; }
+  .pl-painel .erro { font-size: 12px; color: #DC2626; margin-top: 6px; display: none; }
+  .pl-painel .btn-imprimir { width: 100%; justify-content: center; margin-top: 22px; font-size: 15px; cursor: pointer; }
+  .pl-painel .regras { margin-top: 20px; padding: 14px 16px; background: #F1F5F9; border-radius: 12px; font-size: 12.5px; line-height: 1.55; color: #0F172A; }
+  .pl-painel .regras strong { display: block; margin-bottom: 4px; }
+  .pl-preview { overflow: hidden; }
+  .placa { width: 148mm; height: 210mm; background: #fff; color: #0F172A; border-radius: 6mm; box-shadow: 0 8px 40px rgba(15,23,42,.12); padding: 13mm 12mm 9mm; display: flex; flex-direction: column; align-items: center; text-align: center; position: relative; overflow: hidden; font-family: 'Inter', sans-serif; }
+  .placa::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2.2mm; background: #5668FF; }
+  .placa .p-negocio { font-weight: 600; font-size: 10.5pt; letter-spacing: .08em; text-transform: uppercase; color: #5668FF; min-height: 1.3em; max-width: 100%; }
+  .placa .p-titulo { font-family: 'Poppins', 'Inter', sans-serif; font-weight: 700; font-size: 25pt; line-height: 1.12; margin-top: 4mm; letter-spacing: 0; }
+  .placa .p-sub { font-size: 11pt; line-height: 1.45; color: #64748B; margin-top: 3mm; max-width: 108mm; }
+  .placa .p-estrelas { display: flex; gap: 2.2mm; margin-top: 6mm; }
+  .placa .p-estrelas svg { width: 7.5mm; height: 7.5mm; fill: #5668FF; }
+  .placa .p-qr-moldura { margin-top: 6mm; padding: 5mm; background: #fff; border-radius: 5mm; border: .6mm solid #E2E8F0; }
+  .placa #qr { width: 64mm; height: 64mm; }
+  .placa #qr img, .placa #qr canvas { width: 64mm !important; height: 64mm !important; display: block; }
+  .placa .p-passos { display: flex; gap: 4mm; margin-top: 7mm; width: 100%; }
+  .placa .p-passo { flex: 1; background: #F1F5F9; border-radius: 3.5mm; padding: 3.5mm 2.5mm; }
+  .placa .p-passo .n { font-family: 'Poppins', 'Inter', sans-serif; font-weight: 700; font-size: 10pt; color: #fff; background: #5668FF; width: 6.5mm; height: 6.5mm; line-height: 6.5mm; border-radius: 50%; margin: 0 auto 2mm; }
+  .placa .p-passo p { font-size: 8.6pt; line-height: 1.35; margin: 0; color: inherit; }
+  .placa .p-rodape { margin-top: auto; font-size: 7pt; color: #94A3B8; letter-spacing: .02em; }
+  .placa.escura { background: #0F172A; color: #fff; }
+  .placa.escura .p-negocio { color: #22D3EE; }
+  .placa.escura .p-sub { color: #CBD5E1; }
+  .placa.escura .p-passo { background: #1E293B; }
+  .placa.escura .p-estrelas svg { fill: #22D3EE; }
+  .placa.escura .p-qr-moldura { border-color: transparent; }
+  .placa.escura .p-rodape { color: #64748B; }
+  @media (max-width: 700px) {
+    .pl-hero h1 { font-size: 27px; }
+    .pl-grid { padding: 22px 14px; }
+    .placa { zoom: .58; }
+  }
+  .pl-guia { max-width: 760px; margin: 0 auto; }
+  .pl-guia h2 { font-size: 24px; font-weight: 800; letter-spacing: -.5px; margin: 40px 0 14px; color: var(--n900); }
+  .pl-guia p, .pl-guia li { font-size: 15.5px; color: var(--n600); line-height: 1.75; }
+  .pl-guia p { margin-bottom: 16px; }
+  .pl-guia ol, .pl-guia ul { padding-left: 22px; margin-bottom: 18px; }
+  .pl-guia li { margin-bottom: 8px; }
+  .pl-guia li::marker { color: var(--primary); font-weight: 700; }
+  .pl-guia table { width: 100%; border-collapse: collapse; margin: 6px 0 24px; font-size: 14px; }
+  .pl-guia th { text-align: left; padding: 11px 14px; font-size: 11.5px; font-weight: 800; color: var(--n600); border-bottom: 2px solid var(--n300); text-transform: uppercase; }
+  .pl-guia td { padding: 12px 14px; border-bottom: 1px solid #ECECEC; color: var(--n600); vertical-align: top; }
+  .pl-guia a { color: var(--primary); font-weight: 600; }
+  @page { size: 148mm 210mm; margin: 0; }
+  @media print {
+    body > *:not(#ferramenta) { display: none !important; }
+    #ferramenta { padding: 0; }
+    #ferramenta .wrap { padding: 0; max-width: none; }
+    .pl-grid { display: block; padding: 0; background: none; border-radius: 0; }
+    .pl-painel { display: none; }
+    .placa { zoom: 1; border-radius: 0; box-shadow: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+---
+<section class="pl-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="/">Início</a><span class="sep">›</span><span class="current">Placa de avaliação do Google</span></div>
+    <div class="eyebrow">Ferramenta gratuita</div>
+    <h1>QR code de avaliação do Google: crie sua placa grátis para imprimir</h1>
+    <p class="lead">Cole o link de avaliação do seu Perfil da Empresa no Google (o antigo Google Meu Negócio), digite o nome do negócio e imprima. A placa sai em A5, com o QR code de avaliação do Google e as instruções para o cliente. Sem cadastro, e o link não é enviado para a Mori.</p>
+    <p class="conferido">Regras conferidas na Central de Ajuda do Google em 03/12/2026.</p>
+  </div>
+</section>
+
+<section id="ferramenta">
+  <div class="wrap">
+    <div class="pl-grid">
+      <div class="pl-painel">
+        <h2>Monte a sua placa</h2>
+
+        <label for="pl-nome">Nome do seu negócio</label>
+        <input type="text" id="pl-nome" maxlength="48" placeholder="Ex.: Clínica Sorriso Vila Maria" autocomplete="organization">
+
+        <label for="pl-link">Seu link de avaliação do Google</label>
+        <input type="text" id="pl-link" placeholder="https://g.page/r/.../review" inputmode="url">
+        <p class="dica">No computador, abra o seu perfil no Google e clique em <b>Ler avaliações</b> › <b>Receba mais avaliações</b>. Copie o link que aparece ali.</p>
+        <p class="erro" id="pl-erro">Cole o link completo, começando com https://</p>
+
+        <label for="pl-tema">Cor da placa</label>
+        <select id="pl-tema">
+          <option value="clara">Clara (fundo branco)</option>
+          <option value="escura">Escura (fundo azul-marinho)</option>
+        </select>
+
+        <button type="button" class="pill-btn btn-imprimir" id="pl-imprimir">Imprimir ou salvar em PDF</button>
+        <p class="dica">Na janela de impressão, escolha A5 (ou A4 com "ajustar à página"). Na versão escura, ative "gráficos de fundo".</p>
+
+        <div class="regras">
+          <strong>Regras do Google para pedir avaliação</strong>
+          Peça a todos os clientes, não só aos satisfeitos. Não ofereça desconto, brinde nem sorteio em troca. Não peça uma nota específica.
+        </div>
+      </div>
+
+      <div class="pl-preview">
+        <div class="placa" id="placa" aria-label="Prévia da placa de avaliação">
+          <div class="p-negocio" id="pl-placa-nome">Nome do seu negócio</div>
+          <div class="p-titulo">Como foi o seu<br>atendimento?</div>
+          <p class="p-sub">Conte no Google. Sua avaliação ajuda outras pessoas a nos encontrar.</p>
+          <div class="p-estrelas" aria-hidden="true">
+            {%- for i in range(5) %}<svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg>{% endfor %}
+          </div>
+          <div class="p-qr-moldura"><div id="qr"></div></div>
+          <div class="p-passos">
+            <div class="p-passo"><div class="n">1</div><p>Aponte a câmera do celular para o código</p></div>
+            <div class="p-passo"><div class="n">2</div><p>Toque no link que aparecer na tela</p></div>
+            <div class="p-passo"><div class="n">3</div><p>Escolha as estrelas e conte como foi</p></div>
+          </div>
+          <div class="p-rodape">Modelo gratuito · agenciamori.com.br</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:8px;">
+  <div class="wrap">
+    <div class="pl-guia">
+      <h2>Como pegar o link de avaliação do Google</h2>
+      <p>O link e o QR code oficiais ficam no próprio Perfil da Empresa. O Google só gera o QR code pelo navegador do computador. No celular, aparece só o link, e ele já basta para montar a placa aqui.</p>
+      <ol>
+        <li>No computador, pesquise o nome da sua empresa no Google, logado na conta que gerencia o perfil.</li>
+        <li>No painel do perfil, clique em <strong>Ler avaliações</strong>.</li>
+        <li>Clique em <strong>Receba mais avaliações</strong>.</li>
+        <li>Copie o link curto que aparece (algo como <code>g.page/r/…/review</code>) e cole no campo acima.</li>
+      </ol>
+      <p>Antes de imprimir, aponte a câmera do seu celular para a prévia na tela. Se abrir a janela de avaliação do seu perfil, está certo.</p>
+
+      <h2>Onde colocar a placa</h2>
+      <ul>
+        <li><strong>No balcão ou na recepção</strong>, à altura dos olhos de quem está pagando ou saindo.</li>
+        <li><strong>Na mesa de atendimento</strong>, em consultórios, escritórios e salões, onde o cliente espera alguns minutos.</li>
+        <li><strong>Na entrega</strong>, impressa em tamanho menor junto com o pedido ou o comprovante.</li>
+      </ul>
+      <p>A placa funciona melhor junto com um pedido falado: "Se puder, conta no Google como foi o atendimento". E vale mandar o mesmo link por WhatsApp depois do atendimento, para quem não escaneou na hora.</p>
+
+      <h2>O que o Google permite e o que proíbe</h2>
+      <table>
+        <tr><th>Pode</th><th>Não pode</th></tr>
+        <tr><td>Pedir avaliação a todos os clientes</td><td>Pedir só aos clientes satisfeitos</td></tr>
+        <tr><td>Deixar a placa visível e mandar o link</td><td>Oferecer desconto, brinde ou sorteio em troca</td></tr>
+        <tr><td>Perguntar como foi o atendimento</td><td>Pedir uma nota específica ou um texto pronto</td></tr>
+        <tr><td>Responder todas as avaliações</td><td>Avaliar a própria empresa ou pedir a funcionários e parentes</td></tr>
+      </table>
+      <p>As regras completas estão na <a href="https://support.google.com/contributionpolicy/answer/7400114" target="_blank" rel="noopener">política de conteúdo do Google</a>. Quem precisa de um processo contínuo (pedido, resposta e acompanhamento da nota) pode ver como funciona a <a href="/servicos/gestao-de-avaliacoes/">gestão de avaliações no Google</a> da Mori.</p>
+    </div>
+  </div>
+</section>
+
+{% include "partials/faq.njk" %}
+{% include "partials/cta-final.njk" %}
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+(function () {
+  var nome = document.getElementById('pl-nome');
+  var link = document.getElementById('pl-link');
+  var tema = document.getElementById('pl-tema');
+  var erro = document.getElementById('pl-erro');
+  var placa = document.getElementById('placa');
+  var placaNome = document.getElementById('pl-placa-nome');
+  var qrBox = document.getElementById('qr');
+  var EXEMPLO = 'https://agenciamori.com.br/ferramentas/placa-avaliacao-google/';
+  var params = new URLSearchParams(location.search);
+  if (params.get('nome')) nome.value = params.get('nome');
+  if (params.get('tema') === 'escura') tema.value = 'escura';
+
+  function linkValido() { return /^https:\/\/\S+\.\S+/.test(link.value.trim()); }
+
+  function desenharQR(url) {
+    qrBox.innerHTML = '';
+    if (typeof QRCode === 'undefined') { qrBox.textContent = 'Não foi possível carregar o gerador de QR. Recarregue a página.'; return; }
+    new QRCode(qrBox, { text: url, width: 640, height: 640, colorDark: '#0F172A', colorLight: '#FFFFFF', correctLevel: QRCode.CorrectLevel.M });
+  }
+
+  function atualizar() {
+    placaNome.textContent = nome.value.trim() || 'Nome do seu negócio';
+    placa.classList.toggle('escura', tema.value === 'escura');
+    var url = link.value.trim();
+    var ok = linkValido();
+    erro.style.display = (url && !ok) ? 'block' : 'none';
+    desenharQR(ok ? url : EXEMPLO);
+  }
+
+  [nome, link, tema].forEach(function (el) { el.addEventListener('input', atualizar); });
+
+  document.getElementById('pl-imprimir').addEventListener('click', function () {
+    if (!linkValido()) {
+      erro.textContent = 'Cole o seu link de avaliação antes de imprimir. Sem ele, o QR leva para esta página.';
+      erro.style.display = 'block';
+      link.focus();
+      return;
+    }
+    var info = { tema: tema.value, page_path: location.pathname };
+    if (window.gtag) gtag('event', 'placa_avaliacao_impressa', info);
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push(Object.assign({ event: 'placa_avaliacao_impressa' }, info));
+    window.print();
+  });
+
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(atualizar);
+  atualizar();
+})();
+</script>

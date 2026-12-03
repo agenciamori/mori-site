@@ -18,6 +18,10 @@
 - [SEO para Imobiliárias](https://agenciamori.com.br/seo-para-imobiliarias): SEO Local por bairro para imobiliárias e corretores.
 - [SEO para Clínicas de Transplante Capilar](https://agenciamori.com.br/seo-para-clinicas-transplante-capilar): SEO Local para clínicas de transplante capilar.
 
+## Ferramentas
+
+- [Placa de avaliação do Google com QR code](https://agenciamori.com.br/ferramentas/placa-avaliacao-google/): Gerador gratuito de placa A5 para imprimir com o QR code de avaliação do Perfil da Empresa no Google, com as regras do Google para pedir avaliação.
+
 ## Empresa
 
 - [Sobre a Mori](https://agenciamori.com.br/sobre): História, valores e diferenciais da agência.
@@ -27,6 +31,12 @@
 ## Blog
 
 - [Blog da Mori](https://agenciamori.com.br/blog): Conteúdo sobre SEO Local, Google Meu Negócio e GEO.
+- [Como aparecer no ChatGPT](https://agenciamori.com.br/blog/como-aparecer-no-chatgpt/): Guia para empresas de serviço, com o perfil de empresas no ChatGPT (lançado em 10/11/2026 e disponível no Brasil), os robôs da OpenAI e o painel real de uma clínica.
+- [Suporte do Google Meu Negócio](https://agenciamori.com.br/blog/suporte-google-meu-negocio/): Como falar com o suporte do Perfil da Empresa no Google e o caminho oficial para suspensão, verificação, acesso perdido e avaliações falsas.
+- [Como fazer minha empresa aparecer no Google](https://agenciamori.com.br/blog/como-fazer-minha-empresa-aparecer-no-google/): Os 3 lugares onde a empresa aparece (mapa, busca e IA), os fatores de relevância, distância e proeminência e 8 causas de não aparecer.
+- [Google Meu Negócio é gratuito?](https://agenciamori.com.br/blog/google-meu-negocio-gratuito/): O que é o Perfil da Empresa no Google, como funciona, o que é pago à parte, quem pode ter perfil e o golpe da cobrança.
+- [Avaliação no Google Meu Negócio](https://agenciamori.com.br/blog/avaliacoes-google-meu-negocio/): Link e QR oficial, modelos de mensagem e de resposta, o que a política do Google proíbe e como denunciar avaliações falsas.
+- [Como criar o Google Meu Negócio](https://agenciamori.com.br/blog/como-criar-google-meu-negocio/): Passo a passo atualizado, com verificação por vídeo, regras do nome, área de atendimento e os erros que suspendem o perfil.
 - [O que é NAP e por que isso importa pro SEO Local](https://agenciamori.com.br/blog/o-que-e-nap-seo-local): Explica o conceito de NAP (nome, endereço, telefone) e seu impacto direto no ranqueamento local.
 
 ## Key Facts
