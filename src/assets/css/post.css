@@ -3,7 +3,7 @@
 .post-head { padding: 48px 0 8px; }
 .post-head h1 { font-size: 36px; font-weight: 800; letter-spacing: -1px; line-height: 1.18; color: var(--n900); margin: 6px 0 18px; }
 .post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 13px; color: var(--n600); padding-bottom: 22px; border-bottom: 1px solid #ECECEC; }
-.post-meta .av { width: 32px; height: 32px; border-radius: 50%; background: var(--primary); flex-shrink: 0; }
+.post-meta .av { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; flex-shrink: 0; background: #E2E8F0; }
 .post-meta a { color: var(--n900); font-weight: 700; }
 .post-meta .dot { color: var(--n300); }
 
@@ -19,6 +19,17 @@
 .post-body code { font-size: 14px; background: #F1F5F9; padding: 2px 6px; border-radius: 6px; }
 .post-body pre { background: #0F172A; color: #E2E8F0; border-radius: 14px; padding: 18px 20px; overflow-x: auto; margin: 0 0 22px; font-size: 14px; line-height: 1.6; }
 .post-body pre code { background: none; padding: 0; color: inherit; }
+
+.post-cover { display: block; width: 100%; height: auto; border-radius: 18px; margin: 26px 0 0; }
+
+/* Caixa do autor */
+.post-author { display: flex; gap: 18px; align-items: flex-start; background: #F1F5F9; border-radius: 18px; padding: 22px; margin-top: 48px; }
+.post-author img { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.post-author .k { display: block; font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); margin-bottom: 2px; }
+.post-author strong { display: block; font-size: 17px; margin-bottom: 6px; }
+.post-author p { font-size: 14.5px !important; line-height: 1.6 !important; margin-bottom: 10px !important; }
+.post-author .links { display: flex; gap: 18px; font-size: 14px; }
+@media (max-width: 560px) { .post-author { flex-direction: column; } }
 
 /* Resposta direta logo abaixo do H1 */
 .post-answer { font-size: 18px !important; line-height: 1.65 !important; color: var(--n900) !important; font-weight: 500; }

@@ -1,0 +1,63 @@
+---
+layout: layouts/base.njk
+permalink: /404.html
+eleventyExcludeFromCollections: true
+title: "Página não encontrada | Mori"
+description: "A página que você procurou não existe ou mudou de endereço. Veja os guias do blog, os serviços da Mori ou fale com a gente pelo WhatsApp."
+whatsappMsg: "Olá! Cheguei numa página que não existe no site da Mori. Estava procurando: "
+ctaFinal:
+  title: "Não achou o que procurava?"
+  text: "Conte no WhatsApp o que você estava buscando. A gente responde e indica o caminho."
+  button: "Falar no WhatsApp →"
+pageCss: |
+  .e404 { padding: 72px 0 40px; }
+  .e404 .wrap { max-width: 880px; }
+  .e404 .codigo { font-size: 15px; font-weight: 800; color: var(--primary); letter-spacing: .08em; text-transform: uppercase; }
+  .e404 h1 { font-size: 40px; font-weight: 800; letter-spacing: -1px; line-height: 1.15; color: var(--n900); margin: 10px 0 14px; max-width: 20ch; }
+  .e404 .lead { font-size: 17px; color: var(--n600); line-height: 1.65; max-width: 58ch; }
+  .e404 .acoes { display: flex; gap: 12px; flex-wrap: wrap; margin: 26px 0 8px; }
+  .e404 .acoes a { text-decoration: none; }
+  .e404-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 44px; }
+  .e404-col { background: #F1F5F9; border-radius: 18px; padding: 24px 26px; }
+  .e404-col h2 { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--n600); margin-bottom: 12px; }
+  .e404-col ul { list-style: none; padding: 0; margin: 0; }
+  .e404-col li { margin-bottom: 10px; line-height: 1.45; }
+  .e404-col a { color: var(--n900); font-weight: 600; font-size: 15px; text-decoration: none; }
+  .e404-col a:hover { color: var(--primary); }
+  @media (max-width: 760px) { .e404 h1 { font-size: 30px; } .e404-grid { grid-template-columns: 1fr; } }
+---
+<section class="e404">
+  <div class="wrap">
+    <div class="codigo">Erro 404</div>
+    <h1>Essa página não apareceu. Nem no Google.</h1>
+    <p class="lead">O endereço que você acessou não existe ou mudou de lugar. Os links abaixo levam para os conteúdos mais procurados do site.</p>
+    <div class="acoes">
+      <a href="/" class="pill-btn">Ir para a página inicial</a>
+      <a href="/blog/" class="pill-btn ghost">Ver o blog</a>
+    </div>
+
+    <div class="e404-grid">
+      <div class="e404-col">
+        <h2>Guias do blog</h2>
+        <ul>
+          <li><a href="/blog/como-aparecer-no-chatgpt/">Como aparecer no ChatGPT</a></li>
+          <li><a href="/blog/como-fazer-minha-empresa-aparecer-no-google/">Como fazer sua empresa aparecer no Google</a></li>
+          <li><a href="/blog/suporte-google-meu-negocio/">Suporte do Google Meu Negócio</a></li>
+          <li><a href="/blog/avaliacoes-google-meu-negocio/">Avaliações no Google Meu Negócio</a></li>
+          <li><a href="/ferramentas/placa-avaliacao-google/">Placa grátis com QR code de avaliação</a></li>
+        </ul>
+      </div>
+      <div class="e404-col">
+        <h2>Serviços da Mori</h2>
+        <ul>
+          {%- for i in menu.servicos %}
+          <li><a href="{{ i.url }}">{{ i.label }}</a></li>
+          {%- endfor %}
+          <li><a href="/cases/">Cases e resultados</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% include "partials/cta-final.njk" %}

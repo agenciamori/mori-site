@@ -9,7 +9,7 @@ ogType: article
     <div class="eyebrow">{{ categoria }}</div>
     <h1>{{ h1 | safe }}</h1>
     <div class="post-meta">
-      <span class="av" aria-hidden="true"></span>
+      <img class="av" src="/assets/img/gabriel-arruda-avatar.webp" alt="Gabriel Arruda" width="40" height="40">
       <span>Por <a href="/sobre/fundador/">Gabriel Arruda</a>, fundador da Mori</span>
       <span class="dot">·</span>
       <span>Publicado em <time datetime="{{ published | isoDate }}">{{ published | dataBR }}</time></span>
@@ -20,11 +20,23 @@ ogType: article
       <span class="dot">·</span>
       <span>{{ readTime }} min de leitura</span>
     </div>
+    {%- if cover %}
+    <img class="post-cover" src="{{ cover }}" alt="{{ coverAlt or h1 }}" width="1200" height="630" fetchpriority="high">
+    {%- endif %}
   </div>
 </section>
 
 <article class="post-body post-narrow">
 {{ content | safe }}
+  <aside class="post-author" aria-label="Sobre o autor">
+    <img src="/assets/img/gabriel-arruda-avatar.webp" alt="Gabriel Arruda, fundador da Agência Mori" width="88" height="88" loading="lazy">
+    <div>
+      <span class="k">Sobre o autor</span>
+      <strong>Gabriel Arruda</strong>
+      <p>Consultor SEO e fundador da Agência Mori. Trabalha com SEO desde 2019 e já conduziu mais de 20 projetos de SEO Local e GEO, ajudando clínicas, escritórios e empresas de serviço a aparecer no Google Maps, na busca e nas respostas das IAs. As regras citadas nos posts são conferidas nas páginas oficiais do Google e da OpenAI.</p>
+      <div class="links"><a href="/sobre/fundador/">Conheça o Gabriel</a><a href="https://www.linkedin.com/in/gabriel-arruda-477023164/" target="_blank" rel="noopener">LinkedIn</a></div>
+    </div>
+  </aside>
 {%- if related and related.length %}
   <nav class="post-related" aria-label="Leia também">
     <span class="t">Leia também</span>
