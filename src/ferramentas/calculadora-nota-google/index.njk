@@ -1,0 +1,224 @@
+---
+layout: layouts/base.njk
+components: true
+permalink: /ferramentas/calculadora-nota-google/
+updated: 2026-12-03
+keyword: calculadora de nota do Google
+title: "Calculadora de nota do Google: avaliações que faltam | Mori"
+description: "Calculadora de nota do Google: descubra quantas avaliações de 5 estrelas faltam para subir a nota do seu perfil e alcançar o concorrente. Grátis."
+breadcrumbs:
+  - { name: "Ferramentas", url: "/ferramentas/" }
+  - { name: "Calculadora de nota do Google", url: "/ferramentas/calculadora-nota-google/" }
+whatsappMsg: "Olá! Usei a calculadora de nota do Google no site da Mori e quero um plano para conseguir mais avaliações: "
+faqTitle: "Dúvidas sobre a nota no Google"
+faq:
+  - q: "Como o Google calcula a nota do perfil?"
+    a: "A nota é a média das estrelas de todas as avaliações publicadas no Perfil da Empresa, exibida com uma casa decimal. Por isso, uma nota que aparece como 4,6 pode ser, na conta real, qualquer valor entre 4,55 e 4,64."
+  - q: "Por que minha nota quase não muda com avaliações novas?"
+    a: "Porque é uma média. Quanto mais avaliações o perfil tem, menos cada avaliação nova move a nota. Uma empresa com 300 avaliações precisa de muito mais avaliações de 5 estrelas para subir 0,1 ponto do que uma com 30."
+  - q: "Dá para voltar a ter nota 5,0?"
+    a: "Só se a média real voltar a pelo menos 4,95, o que exige muitas avaliações de 5 estrelas depois de qualquer nota baixa. Na prática, uma nota entre 4,6 e 4,9 com muitas avaliações passa mais confiança do que um 5,0 com poucas."
+  - q: "Posso pedir para o cliente dar 5 estrelas?"
+    a: "Não. A política do Google proíbe influenciar a nota ou o texto da avaliação e pedir avaliação só para clientes satisfeitos. O pedido certo é para todos os clientes, perguntando como foi o atendimento."
+  - q: "Vale apagar ou denunciar avaliações ruins para subir a nota?"
+    a: "Só é possível remover avaliações que violam a política do Google, como as falsas ou ofensivas. Avaliação negativa sincera fica no perfil. O caminho para subir a nota é receber avaliações novas com frequência e resolver a causa das reclamações."
+ctaFinal:
+  title: "Quer um plano para chegar nessa nota?"
+  text: "Montamos o processo para sua equipe pedir avaliação a todos os clientes, responder cada uma e acompanhar a distância para os concorrentes do mapa."
+  button: "Quero um plano de avaliações →"
+schemaExtra:
+  - "@type": WebApplication
+    name: "Calculadora de nota do Google"
+    url: "https://agenciamori.com.br/ferramentas/calculadora-nota-google/"
+    description: "Calcula quantas avaliações de 5 estrelas faltam para o Perfil da Empresa no Google chegar a uma nota desejada e alcançar um concorrente."
+    applicationCategory: "BusinessApplication"
+    operatingSystem: "Qualquer navegador"
+    inLanguage: "pt-BR"
+    isAccessibleForFree: true
+    offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" }
+    provider: { "@id": "https://agenciamori.com.br/#organizacao" }
+pageCss: |
+  .tl-hero { padding: 56px 0 8px; }
+  .tl-hero h1 { font-size: 34px; font-weight: 800; letter-spacing: -1px; line-height: 1.2; color: var(--n900); max-width: 24ch; margin-bottom: 16px; }
+  .tl-hero .lead { font-size: 16.5px; color: var(--n600); line-height: 1.65; max-width: 66ch; }
+  #ferramenta { padding: 28px 0 56px; }
+  .tl-grid { display: grid; grid-template-columns: 380px 1fr; gap: 28px; background: #F1F5F9; border-radius: var(--radius-lg); padding: 32px; align-items: start; }
+  .tl-card { background: #fff; border-radius: 16px; padding: 26px; box-shadow: 0 4px 24px rgba(15,23,42,.06); }
+  .tl-card h2 { font-size: 18px; font-weight: 800; margin-bottom: 4px; color: #0F172A; }
+  .tl-card .k { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); margin: 22px 0 2px; }
+  .tl-card label { display: block; font-size: 13px; font-weight: 600; margin: 14px 0 6px; color: #0F172A; }
+  .tl-card input, .tl-card select { width: 100%; font: inherit; font-size: 15px; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 10px; background: #fff; color: #0F172A; }
+  .tl-card input:focus, .tl-card select:focus { outline: 2px solid var(--primary); border-color: transparent; }
+  .tl-card .dica { font-size: 12px; color: #64748B; margin-top: 6px; line-height: 1.45; }
+  .tl-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .res-vazio { color: #64748B; font-size: 15px; line-height: 1.6; }
+  .res-num { font-size: 56px; font-weight: 800; letter-spacing: -2px; color: var(--primary); line-height: 1; }
+  .res-num small { font-size: 18px; letter-spacing: 0; color: #0F172A; font-weight: 700; margin-left: 6px; }
+  .res-txt { font-size: 16px; color: #334155; line-height: 1.6; margin-top: 12px; }
+  .res-bloco { border-top: 1px solid #E2E8F0; margin-top: 20px; padding-top: 18px; }
+  .res-bloco h3 { font-size: 15px; font-weight: 800; margin-bottom: 6px; color: #0F172A; }
+  .res-bloco p { font-size: 15px; color: #334155; line-height: 1.6; margin: 0; }
+  .res-alerta { background: #FEF2F2; border: 1px solid #FECACA; border-radius: 12px; padding: 12px 14px; font-size: 14px; color: #7F1D1D; margin-top: 14px; }
+  .res-nota { font-size: 12.5px; color: #64748B; margin-top: 18px; line-height: 1.5; }
+  .barra { height: 10px; background: #E2E8F0; border-radius: 99px; overflow: hidden; margin-top: 10px; }
+  .barra span { display: block; height: 100%; background: var(--primary); border-radius: 99px; width: 0; transition: width .3s; }
+  .tl-guia { max-width: 760px; margin: 0 auto; }
+  .tl-guia h2 { font-size: 24px; font-weight: 800; letter-spacing: -.5px; margin: 40px 0 14px; color: var(--n900); }
+  .tl-guia p, .tl-guia li { font-size: 15.5px; color: var(--n600); line-height: 1.75; }
+  .tl-guia p { margin-bottom: 16px; }
+  .tl-guia ul { padding-left: 22px; margin-bottom: 18px; }
+  .tl-guia li { margin-bottom: 8px; }
+  .tl-guia a { color: var(--primary); font-weight: 600; }
+  @media (max-width: 860px) { .tl-grid { grid-template-columns: 1fr; padding: 18px; } .tl-hero h1 { font-size: 27px; } .res-num { font-size: 46px; } }
+---
+<section class="tl-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="/">Início</a><span class="sep">›</span><a href="/ferramentas/">Ferramentas</a><span class="sep">›</span><span class="current">Calculadora de nota do Google</span></div>
+    <div class="eyebrow">Ferramenta gratuita</div>
+    <h1>Calculadora de nota do Google: quantas avaliações faltam para subir sua nota</h1>
+    <p class="lead">Informe quantas avaliações seu perfil tem e a nota atual. A calculadora de nota do Google mostra quantas avaliações de 5 estrelas faltam para chegar à nota que você quer e quanto falta para alcançar o concorrente. Nada do que você digita sai do seu navegador.</p>
+  </div>
+</section>
+
+<section id="ferramenta">
+  <div class="wrap">
+    <div class="tl-grid">
+      <div class="tl-card">
+        <h2>Seu perfil hoje</h2>
+        <div class="tl-row">
+          <div><label for="c-qtd">Avaliações</label><input id="c-qtd" type="number" min="1" step="1" inputmode="numeric" placeholder="Ex.: 48"></div>
+          <div><label for="c-nota">Nota atual</label><input id="c-nota" type="text" inputmode="decimal" placeholder="Ex.: 4,3"></div>
+        </div>
+        <label for="c-meta">Nota que você quer</label>
+        <select id="c-meta"></select>
+
+        <div class="k">Opcional</div>
+        <label for="c-media">Nota média das avaliações novas</label>
+        <select id="c-media">
+          <option value="5">5,0 (todas com 5 estrelas)</option>
+          <option value="4.9" selected>4,9 (quase todas com 5 estrelas)</option>
+          <option value="4.8">4,8</option>
+          <option value="4.7">4,7</option>
+        </select>
+        <p class="dica">Ninguém recebe só 5 estrelas. Usar 4,9 deixa a conta mais realista.</p>
+        <label for="c-ritmo">Avaliações novas por mês hoje</label>
+        <input id="c-ritmo" type="number" min="0" step="1" inputmode="numeric" placeholder="Ex.: 6">
+
+        <div class="k">Concorrente (opcional)</div>
+        <div class="tl-row">
+          <div><label for="c-cqtd">Avaliações</label><input id="c-cqtd" type="number" min="0" step="1" inputmode="numeric" placeholder="Ex.: 210"></div>
+          <div><label for="c-cnota">Nota</label><input id="c-cnota" type="text" inputmode="decimal" placeholder="Ex.: 4,7"></div>
+        </div>
+        <p class="dica">Use o primeiro colocado do mapa quando você busca o seu serviço no seu bairro.</p>
+      </div>
+
+      <div class="tl-card" id="resultado" aria-live="polite">
+        <p class="res-vazio">Preencha o número de avaliações e a nota atual para ver o resultado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:8px;">
+  <div class="wrap">
+    <div class="tl-guia">
+      <h2>Como a conta funciona</h2>
+      <p>A nota do Perfil da Empresa no Google é a média das estrelas de todas as avaliações, mostrada com uma casa decimal. Para a nota exibida chegar a 4,6, a média real precisa passar de 4,55. A calculadora usa essa regra e a nota média que você espera para as avaliações novas.</p>
+      <p>Um exemplo: um perfil com 50 avaliações e nota 4,2 precisa de cerca de 39 avaliações novas, todas de 5 estrelas, para aparecer com 4,6. Com 200 avaliações, seriam cerca de 156. Quanto maior o perfil, mais devagar a nota se move, para cima e para baixo.</p>
+      <p>Como a nota atual que o Google mostra também é arredondada, o resultado é uma estimativa. Pode faltar uma ou duas avaliações a mais ou a menos.</p>
+
+      <h2>O que fazer com o resultado</h2>
+      <ul>
+        <li><strong>Peça para todos os clientes, todo mês.</strong> O número que faltou acima vira meta de processo, nunca meta para a equipe cobrar de cliente, o que a política do Google proíbe.</li>
+        <li><strong>Facilite o pedido.</strong> Use o link oficial de avaliação e deixe uma <a href="/ferramentas/placa-avaliacao-google/">placa com o QR code de avaliação</a> no balcão.</li>
+        <li><strong>Resolva a causa das notas baixas.</strong> Se as reclamações se repetem (espera, preço não explicado, atendimento por telefone), a nota volta a cair.</li>
+        <li><strong>Responda todas as avaliações.</strong> Veja modelos prontos no guia de <a href="/blog/avaliacoes-google-meu-negocio/">avaliações no Google Meu Negócio</a>.</li>
+      </ul>
+      <p>Para quem quer o processo inteiro funcionando, a Mori faz a <a href="/servicos/gestao-de-avaliacoes/">gestão de avaliações no Google</a>.</p>
+    </div>
+  </div>
+</section>
+
+{% include "partials/faq.njk" %}
+{% include "partials/cta-final.njk" %}
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var meta = $('c-meta');
+  for (var v = 50; v >= 40; v--) {
+    var o = document.createElement('option'); o.value = (v / 10).toFixed(1);
+    o.textContent = (v / 10).toFixed(1).replace('.', ',');
+    if (v === 46) o.selected = true;
+    meta.appendChild(o);
+  }
+  var res = $('resultado'), registrado = false;
+  function num(id) { var s = ($(id).value || '').trim().replace(',', '.'); return s === '' ? NaN : Number(s); }
+  function fmt(x) { return x.toFixed(1).replace('.', ','); }
+  function inteiro(x) { return x.toLocaleString('pt-BR'); }
+  // Quantas avaliações com média m levam a média real de (n, r) a pelo menos alvo.
+  function faltam(n, r, alvo, m) {
+    if (r >= alvo) return 0;
+    if (m <= alvo) return Infinity;
+    return Math.ceil(n * (alvo - r) / (m - alvo) - 1e-9);
+  }
+  function calcular() {
+    var n = num('c-qtd'), r = num('c-nota'), t = Number(meta.value), m = Number($('c-media').value);
+    var ritmo = num('c-ritmo'), cn = num('c-cqtd'), cr = num('c-cnota');
+    if (!(n >= 1) || !(r >= 1 && r <= 5)) {
+      res.innerHTML = '<p class="res-vazio">Preencha o número de avaliações e a nota atual (de 1 a 5) para ver o resultado.</p>';
+      return;
+    }
+    n = Math.round(n);
+    var alvo = t >= 5 ? 4.95 : t - 0.05, html = '';
+    var x = faltam(n, r, alvo, m);
+    if (r >= alvo) {
+      html += '<div class="res-num">0<small>avaliações</small></div><p class="res-txt">Seu perfil já está com nota ' + fmt(r) + ', igual ou acima de ' + fmt(t) + '. O trabalho agora é manter: avaliações novas todo mês seguram a nota quando chegar uma avaliação ruim.</p>';
+    } else if (!isFinite(x)) {
+      html += '<p class="res-txt"><strong>Com avaliações novas de média ' + fmt(m) + ', a nota não chega a ' + fmt(t) + '.</strong> A média das avaliações novas precisa ser maior que a nota que você quer. Escolha uma nota menor ou uma média maior para as avaliações novas.</p>';
+    } else {
+      html += '<div class="res-num">' + inteiro(x) + '<small>avaliações novas</small></div>';
+      html += '<p class="res-txt">É o que falta, com média ' + fmt(m) + ', para o perfil sair de <strong>' + fmt(r) + '</strong> e aparecer com <strong>' + fmt(t) + '</strong> no Google. O perfil ficaria com ' + inteiro(n + x) + ' avaliações.</p>';
+      if (ritmo > 0) {
+        var meses = Math.ceil(x / ritmo);
+        html += '<div class="res-bloco"><h3>No ritmo atual</h3><p>Recebendo ' + inteiro(Math.round(ritmo)) + ' por mês, isso leva cerca de <strong>' + inteiro(meses) + (meses === 1 ? ' mês' : ' meses') + '</strong>, se nenhuma avaliação ruim chegar no caminho.</p></div>';
+      }
+      if (t >= 5) html += '<div class="res-alerta">Para aparecer com 5,0, a média real precisa ficar em pelo menos 4,95. Na prática, uma nota entre 4,6 e 4,9 com muitas avaliações passa mais confiança do que um 5,0 com poucas.</div>';
+    }
+    if (cn >= 0 && !isNaN(cn)) {
+      var dif = Math.round(cn) - n;
+      var b = '<div class="res-bloco"><h3>Comparado ao concorrente</h3>';
+      if (dif > 0) {
+        b += '<p>O concorrente tem <strong>' + inteiro(dif) + ' avaliações a mais</strong> que você (' + inteiro(Math.round(cn)) + ' contra ' + inteiro(n) + ').';
+        if (ritmo > 0) b += ' No seu ritmo atual, empatar em quantidade levaria cerca de ' + inteiro(Math.ceil(dif / ritmo)) + ' meses, sem contar as avaliações que ele continua recebendo.';
+        b += '</p>';
+      } else {
+        b += '<p>Você tem ' + (dif === 0 ? 'o mesmo número de avaliações que' : '<strong>' + inteiro(-dif) + ' avaliações a mais</strong> que') + ' o concorrente.</p>';
+      }
+      var pct = Math.min(100, Math.round(100 * n / Math.max(n, cn || 1)));
+      b += '<div class="barra" aria-hidden="true"><span style="width:' + pct + '%"></span></div>';
+      if (cr >= 1 && cr <= 5) {
+        if (cr > r) {
+          var y = faltam(n, r, cr - 0.05, m);
+          b += '<p style="margin-top:12px;">Para igualar a nota dele (' + fmt(cr) + '), ' + (isFinite(y) ? 'faltam cerca de <strong>' + inteiro(y) + ' avaliações</strong> com média ' + fmt(m) + '.' : 'as avaliações novas precisam ter média maior que ' + fmt(cr) + '.') + '</p>';
+        } else {
+          b += '<p style="margin-top:12px;">Sua nota (' + fmt(r) + ') já é igual ou maior que a dele (' + fmt(cr) + ').</p>';
+        }
+      }
+      html += b + '</div>';
+    }
+    html += '<p class="res-nota">Estimativa: o Google mostra a nota arredondada para uma casa decimal, então o número real pode variar em uma ou duas avaliações.</p>';
+    res.innerHTML = html;
+    if (!registrado) {
+      registrado = true;
+      if (window.gtag) gtag('event', 'calculadora_nota_usada', { page_path: location.pathname });
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'calculadora_nota_usada', page_path: location.pathname });
+    }
+  }
+  ['c-qtd', 'c-nota', 'c-meta', 'c-media', 'c-ritmo', 'c-cqtd', 'c-cnota'].forEach(function (id) {
+    $(id).addEventListener('input', calcular);
+    $(id).addEventListener('change', calcular);
+  });
+})();
+</script>

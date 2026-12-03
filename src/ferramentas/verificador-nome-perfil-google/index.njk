@@ -1,0 +1,267 @@
+---
+layout: layouts/base.njk
+components: true
+permalink: /ferramentas/verificador-nome-perfil-google/
+updated: 2026-12-03
+keyword: nome no Google Meu Negócio
+title: "Nome no Google Meu Negócio: verificador grátis | Mori"
+description: "Verifique o nome no Google Meu Negócio: a ferramenta aponta bairro, serviço, telefone, slogan e outros termos que as regras do Google proíbem."
+breadcrumbs:
+  - { name: "Ferramentas", url: "/ferramentas/" }
+  - { name: "Verificador do nome do perfil", url: "/ferramentas/verificador-nome-perfil-google/" }
+whatsappMsg: "Olá! Usei o verificador de nome do perfil no site da Mori e quero uma revisão completa do meu Perfil da Empresa no Google."
+faqTitle: "Dúvidas sobre o nome no perfil"
+faq:
+  - q: "Posso colocar o bairro ou o serviço no nome do Google Meu Negócio?"
+    a: "Só se fizerem parte do nome real da empresa, aquele que aparece na fachada, no site e nos documentos. Acrescentar bairro, cidade ou serviço só para aparecer nas buscas viola as diretrizes de representação do Google."
+  - q: "O que acontece se o nome tiver palavras proibidas?"
+    a: "O Google pode editar o nome por conta própria, aceitar sugestões de edição de outros usuários ou suspender o perfil. Concorrentes também podem sugerir a correção do nome pelo Google Maps."
+  - q: "Mas o nome com palavra-chave não ajuda a aparecer no Google?"
+    a: "Pode ajudar por um tempo, e é por isso que tanta gente faz. O risco é perder o perfil, com as avaliações juntas, numa suspensão. Categoria certa, avaliações frequentes e um site com as páginas de serviço trazem o mesmo efeito sem esse risco."
+  - q: "Se eu mudar o nome, o perfil precisa ser verificado de novo?"
+    a: "Pode precisar. Mudanças no nome, no endereço ou na categoria podem levar o Google a pedir uma nova verificação. Por isso, vale corrigir o nome uma vez só, já do jeito certo."
+  - q: "A ferramenta envia o nome da minha empresa para a Mori?"
+    a: "Não. A verificação acontece no seu navegador, e o que você digita não é enviado para a Mori nem para outro serviço."
+ctaFinal:
+  title: "Quer uma revisão do perfil inteiro?"
+  text: "O nome é só um dos pontos. Revisamos categoria, endereço, área de atendimento e avaliações, e mostramos o que impede o seu perfil de aparecer no mapa."
+  button: "Quero revisar meu perfil →"
+schemaExtra:
+  - "@type": WebApplication
+    name: "Verificador do nome do perfil no Google"
+    url: "https://agenciamori.com.br/ferramentas/verificador-nome-perfil-google/"
+    description: "Aponta termos que as diretrizes do Google proíbem no nome do Perfil da Empresa (antigo Google Meu Negócio), como bairro, serviço, telefone e slogan."
+    applicationCategory: "BusinessApplication"
+    operatingSystem: "Qualquer navegador"
+    inLanguage: "pt-BR"
+    isAccessibleForFree: true
+    offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" }
+    provider: { "@id": "https://agenciamori.com.br/#organizacao" }
+pageCss: |
+  .tl-hero { padding: 56px 0 8px; }
+  .tl-hero h1 { font-size: 34px; font-weight: 800; letter-spacing: -1px; line-height: 1.2; color: var(--n900); max-width: 24ch; margin-bottom: 16px; }
+  .tl-hero .lead { font-size: 16.5px; color: var(--n600); line-height: 1.65; max-width: 66ch; }
+  #ferramenta { padding: 28px 0 56px; }
+  .tl-grid { display: grid; grid-template-columns: 380px 1fr; gap: 28px; background: #F1F5F9; border-radius: var(--radius-lg); padding: 32px; align-items: start; }
+  .tl-card { background: #fff; border-radius: 16px; padding: 26px; box-shadow: 0 4px 24px rgba(15,23,42,.06); }
+  .tl-card h2 { font-size: 18px; font-weight: 800; margin-bottom: 4px; color: #0F172A; }
+  .tl-card label { display: block; font-size: 13px; font-weight: 600; margin: 16px 0 6px; color: #0F172A; }
+  .tl-card input { width: 100%; font: inherit; font-size: 15px; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 10px; background: #fff; color: #0F172A; }
+  .tl-card input:focus { outline: 2px solid var(--primary); border-color: transparent; }
+  .tl-card .dica { font-size: 12px; color: #64748B; margin-top: 6px; line-height: 1.45; }
+  .tl-card button { margin-top: 22px; width: 100%; border: 0; cursor: pointer; font: inherit; font-weight: 700; font-size: 15px; color: #fff; background: var(--primary); border-radius: 999px; padding: 13px 18px; }
+  .tl-card button:hover { background: #4555E8; }
+  .res-vazio { color: #64748B; font-size: 15px; line-height: 1.6; }
+  .res-status { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px; text-transform: uppercase; letter-spacing: .05em; border-radius: 999px; padding: 7px 14px; }
+  .st-ok { background: #ECFDF5; color: #047857; }
+  .st-atencao { background: #FFFBEB; color: #B45309; }
+  .st-risco { background: #FEF2F2; color: #B91C1C; }
+  .res-titulo { font-size: 20px; font-weight: 800; color: #0F172A; margin: 14px 0 6px; line-height: 1.35; }
+  .res-txt { font-size: 15px; color: #334155; line-height: 1.6; }
+  .res-lista { list-style: none; padding: 0; margin: 18px 0 0; }
+  .res-lista li { border-top: 1px solid #E2E8F0; padding: 14px 0; display: grid; grid-template-columns: 92px 1fr; gap: 12px; align-items: start; }
+  .res-lista .tag { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; border-radius: 999px; padding: 4px 10px; text-align: center; }
+  .res-lista b { display: block; color: #0F172A; font-size: 15px; margin-bottom: 2px; }
+  .res-lista span.d { font-size: 14px; color: #475569; line-height: 1.55; }
+  .res-lista mark { background: #FEE2E2; color: #7F1D1D; border-radius: 4px; padding: 0 4px; }
+  .res-sugestao { background: #EEF0FF; border-radius: 12px; padding: 14px 16px; margin-top: 18px; }
+  .res-sugestao small { display: block; font-size: 12px; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; }
+  .res-sugestao strong { font-size: 17px; color: #0F172A; }
+  .res-nota { font-size: 12.5px; color: #64748B; margin-top: 18px; line-height: 1.5; }
+  .tl-guia { max-width: 760px; margin: 0 auto; }
+  .tl-guia h2 { font-size: 24px; font-weight: 800; letter-spacing: -.5px; margin: 40px 0 14px; color: var(--n900); }
+  .tl-guia p, .tl-guia li, .tl-guia td, .tl-guia th { font-size: 15.5px; color: var(--n600); line-height: 1.7; }
+  .tl-guia p { margin-bottom: 16px; }
+  .tl-guia a { color: var(--primary); font-weight: 600; }
+  .tl-guia table { width: 100%; border-collapse: collapse; margin: 8px 0 20px; }
+  .tl-guia th { text-align: left; color: #0F172A; font-weight: 700; border-bottom: 2px solid #E2E8F0; padding: 10px 8px; }
+  .tl-guia td { border-bottom: 1px solid #E2E8F0; padding: 10px 8px; vertical-align: top; }
+  .tl-guia s { color: #B91C1C; }
+  @media (max-width: 860px) { .tl-grid { grid-template-columns: 1fr; padding: 18px; } .tl-hero h1 { font-size: 27px; } .res-lista li { grid-template-columns: 1fr; gap: 6px; } .res-lista .tag { justify-self: start; } }
+---
+<section class="tl-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="/">Início</a><span class="sep">›</span><a href="/ferramentas/">Ferramentas</a><span class="sep">›</span><span class="current">Verificador do nome do perfil</span></div>
+    <div class="eyebrow">Ferramenta gratuita</div>
+    <h1>Nome no Google Meu Negócio: verifique se o seu segue as regras</h1>
+    <p class="lead">Cole o nome que está no seu perfil. O verificador aponta o que as diretrizes do Google não permitem no nome no Google Meu Negócio, como bairro, serviço, slogan, telefone e horário, e sugere uma versão limpa. A verificação roda no seu navegador e nada é enviado.</p>
+  </div>
+</section>
+
+<section id="ferramenta">
+  <div class="wrap">
+    <div class="tl-grid">
+      <form class="tl-card" id="form-nome" novalidate>
+        <h2>Nome do perfil</h2>
+        <label for="v-nome">Nome como está no Google hoje</label>
+        <input id="v-nome" type="text" autocomplete="off" placeholder="Ex.: Clínica Sorriso Implantes Moema">
+        <label for="v-real">Nome real da empresa (opcional)</label>
+        <input id="v-real" type="text" autocomplete="off" placeholder="Ex.: Clínica Sorriso">
+        <p class="dica">O nome que está na fachada, no site e nos documentos. Com ele, a verificação fica mais precisa.</p>
+        <label for="v-local">Cidade ou bairro onde a empresa fica (opcional)</label>
+        <input id="v-local" type="text" autocomplete="off" placeholder="Ex.: Moema">
+        <button type="submit">Verificar nome</button>
+      </form>
+
+      <div class="tl-card" id="resultado" aria-live="polite">
+        <p class="res-vazio">Digite o nome do perfil e clique em Verificar nome.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:8px;">
+  <div class="wrap">
+    <div class="tl-guia">
+      <h2>O que o Google permite no nome do perfil</h2>
+      <p>A regra está nas <a href="https://support.google.com/business/answer/3038177" target="_blank" rel="noopener">diretrizes de representação do Perfil da Empresa</a>: o nome deve ser o mesmo que a empresa usa no mundo real, de forma consistente na fachada, no site e nos documentos. Tudo que for acrescentado só para aparecer nas buscas é proibido.</p>
+      <table>
+        <thead><tr><th>O que não pode</th><th>Exemplo</th></tr></thead>
+        <tbody>
+          <tr><td>Serviço ou palavra-chave</td><td>Clínica Sorriso <s>Implantes e Ortodontia</s></td></tr>
+          <tr><td>Bairro, cidade ou referência</td><td>Pizzaria do Zé <s>Próximo ao Metrô Tatuapé</s></td></tr>
+          <tr><td>Slogan ou termo promocional</td><td>Auto Center Silva <s>O Melhor Preço de SP</s></td></tr>
+          <tr><td>Telefone, site ou horário</td><td>Chaveiro Rápido <s>24h</s></td></tr>
+          <tr><td>Caixa alta e símbolos que a marca não usa</td><td><s>BARBEARIA DOM ★</s></td></tr>
+        </tbody>
+      </table>
+      <p>A exceção: se a palavra faz parte do nome real, ela pode ficar. Uma empresa que se chama, de fato, "Chaveiro 24 Horas" e usa esse nome na fachada pode manter o "24 Horas". Por isso o verificador pergunta o nome real: o que está nele não é apontado como problema.</p>
+
+      <h2>Como corrigir o nome sem perder o perfil</h2>
+      <p>Edite o nome uma vez só, já na versão final, pelo painel do Perfil da Empresa. A mudança pode passar por análise e, às vezes, o Google pede uma nova verificação. Não troque nome, endereço e categoria ao mesmo tempo. O passo a passo completo está no guia de <a href="/blog/como-criar-google-meu-negocio/">como criar o Google Meu Negócio</a>, e se o perfil já foi suspenso, veja como falar com o <a href="/blog/suporte-google-meu-negocio/">suporte do Google Meu Negócio</a>.</p>
+      <p>O verificador procura padrões comuns de nome com termos extras. Ele não conhece todos os bairros, serviços e marcas, e não substitui a leitura das diretrizes. Para uma revisão do perfil inteiro, conheça o serviço de <a href="/servicos/google-meu-negocio/">Google Meu Negócio</a> da Mori.</p>
+    </div>
+  </div>
+</section>
+
+{% include "partials/faq.njk" %}
+{% include "partials/cta-final.njk" %}
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function norm(s) { return (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  var LOCAIS = ['sao paulo', 'zona sul', 'zona norte', 'zona leste', 'zona oeste', 'proximo', 'proxima', 'perto', 'metro', 'estacao', 'avenida', 'av', 'rua', 'shopping',
+    'moema', 'pinheiros', 'vila mariana', 'itaim bibi', 'itaim', 'jardins', 'jardim paulista', 'jardim europa', 'brooklin', 'tatuape', 'santana', 'perdizes', 'vila madalena', 'paulista',
+    'morumbi', 'butanta', 'lapa', 'mooca', 'ipiranga', 'saude', 'campo belo', 'higienopolis', 'consolacao', 'liberdade', 'aclimacao', 'bela vista', 'vila olimpia', 'analia franco',
+    'santo amaro', 'pompeia', 'barra funda', 'vila nova conceicao', 'cerqueira cesar', 'chacara santo antonio', 'granja viana', 'alphaville', 'osasco', 'guarulhos', 'santo andre',
+    'sao bernardo', 'sao caetano', 'abc', 'barueri', 'campinas', 'santos', 'rio de janeiro', 'belo horizonte', 'curitiba', 'porto alegre', 'brasilia', 'salvador', 'recife', 'fortaleza',
+    'sp', 'rj', 'mg', 'pr', 'sc', 'rs', 'df'];
+  var SERVICOS = ['implante', 'implantes', 'ortodontia', 'aparelho', 'clareamento', 'dentista', 'dentistas', 'odontologia', 'protese', 'lente de contato dental', 'lentes de contato',
+    'harmonizacao', 'harmonizacao facial', 'botox', 'estetica', 'depilacao', 'depilacao a laser', 'laser', 'dermatologia', 'dermatologista', 'cirurgia plastica', 'emagrecimento',
+    'fisioterapia', 'pilates', 'psicologo', 'psicologa', 'psicologia', 'terapia', 'nutricionista', 'nutricao', 'pediatra', 'ginecologista', 'oftalmologista', 'cardiologista', 'exames',
+    'advogado', 'advogados', 'advocacia', 'trabalhista', 'previdenciario', 'previdenciaria', 'divorcio', 'inventario', 'criminal', 'tributario', 'contabilidade', 'contador',
+    'corte', 'cortes', 'barba', 'barbeiro', 'cabeleireiro', 'manicure', 'sobrancelha', 'cilios', 'veterinario', 'veterinaria', 'banho e tosa', 'conserto', 'assistencia tecnica',
+    'manutencao', 'reforma', 'reformas', 'instalacao', 'desentupidora', 'chaveiro', 'delivery', 'entrega', 'atendimento domiciliar', 'consultas', 'consulta'];
+  var MARKETING = ['melhor', 'melhores', 'top', 'numero 1', 'n 1', 'no 1', 'n1', 'barato', 'barata', 'baratos', 'menor preco', 'preco justo', 'promocao', 'promocoes', 'gratis', 'gratuito',
+    'gratuita', 'desconto', 'descontos', 'oferta', 'ofertas', 'qualidade', 'confianca', 'garantia', 'oficial', 'referencia', 'especializada', 'especializado', 'premiado', 'premiada'];
+  var HORARIO = ['24h', '24 h', '24 horas', '24hs', 'aberto', 'aberta', 'abertos', 'fechado', 'fechada', 'plantao', 'domingo', 'domingos', 'feriados', 'sabado', 'sabados'];
+  var LOC_FORTE = ['zona sul', 'zona norte', 'zona leste', 'zona oeste', 'proximo', 'proxima', 'perto', 'metro', 'estacao', 'avenida', 'av', 'rua', 'shopping'];
+  var MK_FORTE = ['melhor', 'melhores', 'numero 1', 'n 1', 'no 1', 'n1', 'nº 1', 'barato', 'barata', 'baratos', 'menor preco', 'preco justo', 'promocao', 'promocoes', 'gratis', 'desconto', 'descontos', 'oferta', 'ofertas'];
+  var JURIDICO = ['ltda', 'me', 'eireli', 'epp', 's a', 's/a', 'sa', 'mei'];
+  var CONECTIVOS = ['de', 'da', 'do', 'das', 'dos', 'e', 'a', 'o', 'em', 'the', 'and'];
+
+  function achar(lista, n) {
+    var achados = [];
+    lista.forEach(function (t) {
+      var re = new RegExp('(^|[^a-z0-9])' + t.replace(/[.*+?^${}()|[\]\\\/]/g, '\\$&') + '(?=$|[^a-z0-9])');
+      if (re.test(n) && achados.indexOf(t) < 0) achados.push(t);
+    });
+    // remove termos contidos em outro termo achado (ex.: "harmonizacao" e "harmonizacao facial")
+    return achados.filter(function (t) { return !achados.some(function (o) { return o !== t && o.indexOf(t) >= 0; }); });
+  }
+  function noReal(t, realN) { return realN && new RegExp('(^|[^a-z0-9])' + t.replace(/[.*+?^${}()|[\]\\\/]/g, '\\$&') + '(?=$|[^a-z0-9])').test(realN); }
+  function lista(ts) { return ts.map(function (t) { return '<mark>' + esc(t) + '</mark>'; }).join(', '); }
+
+  $('form-nome').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var nome = $('v-nome').value.trim(), real = $('v-real').value.trim(), local = $('v-local').value.trim();
+    var res = $('resultado');
+    if (!nome) { res.innerHTML = '<p class="res-vazio">Digite o nome do perfil para verificar.</p>'; return; }
+    var n = norm(nome), realN = norm(real), itens = [];
+    function add(nivel, titulo, desc) { itens.push({ nivel: nivel, titulo: titulo, desc: desc }); }
+    function filtra(ts) { return ts.filter(function (t) { return !noReal(t, realN); }); }
+
+    if (real) {
+      var tokR = realN.split(/[^a-z0-9]+/).filter(Boolean);
+      var extras = n.split(/[^a-z0-9]+/).filter(function (t) { return t && CONECTIVOS.indexOf(t) < 0 && tokR.indexOf(t) < 0; });
+      extras = extras.filter(function (t, i) { return extras.indexOf(t) === i; });
+      if (extras.length) add('risco', 'Palavras que não estão no nome real', 'O perfil tem ' + lista(extras) + ', que não aparecem no nome real que você informou. Tudo que vai além do nome usado na fachada e nos documentos viola as diretrizes.');
+      else add('ok', 'Igual ao nome real', 'Todas as palavras do perfil estão no nome real que você informou.');
+    }
+
+    var locais = LOCAIS.slice();
+    if (local) local.split(/[,;\/]/).forEach(function (l) { l = norm(l).trim(); if (l.length > 1) locais.push(l); });
+    var mSep = nome.match(/\s[-|\u2013\u2014:·\/]\s|\s\|\s|\(/);
+    var aposSep = mSep ? norm(nome.slice(mSep.index + mSep[0].length)) : '';
+    function forte(t, base) { return base.indexOf(t) >= 0 || (aposSep && noReal(t, aposSep)); }
+    var loc = filtra(achar(locais, n));
+    var locF = loc.filter(function (t) { return forte(t, LOC_FORTE); }), locA = loc.filter(function (t) { return locF.indexOf(t) < 0; });
+    if (locF.length) add('risco', 'Localização no nome', 'Encontramos ' + lista(locF) + '. Bairro, cidade e referências (metrô, avenida, "próximo a") só podem ficar se fizerem parte do nome real.');
+    if (locA.length) add('atencao', 'Possível bairro ou cidade', 'Encontramos ' + lista(locA) + '. Se a palavra não está no nome da fachada, ela é localização e precisa sair.');
+    var mk = filtra(achar(MARKETING, n).concat(/(^|\s)(#|n[ºo°]\s?)1(\s|$)/.test(n) ? ['nº 1'] : []));
+    var mkF = mk.filter(function (t) { return forte(t, MK_FORTE); }), mkA = mk.filter(function (t) { return mkF.indexOf(t) < 0; });
+    if (mkF.length) add('risco', 'Slogan ou termo promocional', 'Encontramos ' + lista(mkF) + '. Termos de propaganda e de preço não podem ir no nome.');
+    if (mkA.length) add('atencao', 'Possível termo de propaganda', 'Encontramos ' + lista(mkA) + '. Só pode ficar se fizer parte do nome usado na fachada.');
+    var hr = filtra(achar(HORARIO, n));
+    if (hr.length) add('risco', 'Horário ou funcionamento', 'Encontramos ' + lista(hr) + '. Horário vai no campo de horário do perfil, não no nome.');
+    var digitos = (nome.match(/\d/g) || []).length;
+    if (digitos >= 8 && /\d[\d\s().\-]{6,}\d/.test(nome)) add('risco', 'Telefone no nome', 'O nome parece ter um número de telefone. Ele vai no campo de telefone do perfil.');
+    if (/(www\.|https?:|\.com\b|\.br\b|@)/i.test(nome)) add('risco', 'Site, e-mail ou rede social', 'O nome tem um endereço de site, e-mail ou @ de rede social. Esses dados têm campos próprios no perfil.');
+    if (/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B50}\u{2705}]|[★☆✓✔♥❤►▶•]/u.test(nome)) add('risco', 'Emoji ou símbolo', 'O nome tem emoji ou símbolo decorativo. Só pode ficar se fizer parte da marca registrada e da fachada.');
+    var sv = filtra(achar(SERVICOS, n));
+    if (sv.length) add('atencao', 'Serviço ou palavra-chave', 'Encontramos ' + lista(sv) + '. Se a palavra não faz parte do nome na fachada, ela é palavra-chave e precisa sair.');
+    var sep = nome.match(/\s[-|\u2013\u2014:·]\s|\s\|\s|\s\/\s|\(|\)/);
+    if (sep) add('atencao', 'Separador no nome', 'O sinal <mark>' + esc(sep[0].trim()) + '</mark> costuma separar o nome real de termos acrescentados. Confira se o que vem depois dele está na fachada.');
+    var jur = filtra(achar(JURIDICO, n));
+    if (jur.length) add('atencao', 'Termo jurídico', 'Encontramos ' + lista(jur) + '. Ltda, ME e EIRELI só ficam se a empresa é conhecida assim pelo público.');
+    var letras = nome.replace(/[^A-Za-zÀ-ÿ]/g, ''), maius = nome.replace(/[^A-ZÀ-Þ]/g, '');
+    if (letras.length >= 6 && maius.length / letras.length > 0.8) add('atencao', 'Tudo em maiúsculas', 'Caixa alta só é permitida quando a marca é escrita assim, como uma sigla.');
+    if (nome.length > 50) add('atencao', 'Nome longo', 'Com ' + nome.length + ' caracteres, o nome provavelmente tem termos além do nome real.');
+    if (/!/.test(nome)) add('atencao', 'Pontuação de propaganda', 'Ponto de exclamação no nome costuma ser propaganda, a menos que esteja na marca.');
+
+    var problemas = itens.filter(function (i) { return i.nivel !== 'ok'; });
+    var nivel = problemas.some(function (i) { return i.nivel === 'risco'; }) ? 'risco' : (problemas.length ? 'atencao' : 'ok');
+    var STATUS = { ok: ['st-ok', 'Dentro das regras'], atencao: ['st-atencao', 'Pede atenção'], risco: ['st-risco', 'Fora das regras'] };
+    var TITULO = {
+      ok: 'Não encontramos termos proibidos nesse nome.',
+      atencao: 'O nome pode ter termos além do nome real.',
+      risco: 'Esse nome tem termos que as diretrizes do Google proíbem.'
+    };
+    var html = '<span class="res-status ' + STATUS[nivel][0] + '">' + STATUS[nivel][1] + '</span>';
+    html += '<p class="res-titulo">' + TITULO[nivel] + '</p><p class="res-txt">Nome verificado: <strong>' + esc(nome) + '</strong></p>';
+    if (itens.length) {
+      html += '<ul class="res-lista">' + itens.map(function (i) {
+        var t = STATUS[i.nivel];
+        return '<li><span class="tag ' + t[0] + '">' + (i.nivel === 'ok' ? 'ok' : i.nivel === 'risco' ? 'risco' : 'atenção') + '</span><div><b>' + i.titulo + '</b><span class="d">' + i.desc + '</span></div></li>';
+      }).join('') + '</ul>';
+    }
+    if (nivel !== 'ok') {
+      var sug = real;
+      if (!sug) {
+        var base = nome.split(/\s[-|\u2013\u2014:·\/]\s|\s\|\s|\(/)[0].replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}★☆✓✔♥❤►▶•!]/gu, '').replace(/\d[\d\s().\-]{6,}\d/g, '').trim();
+        var tirar = locF.concat(mkF, hr, sv, locA, mkA), ws = base.split(/\s+/);
+        tirar.forEach(function (t) {
+          var tw = t.split(' ');
+          // serviço na primeira palavra costuma ser o tipo do negócio ("Chaveiro Rápido"), então fica
+          for (var i = sv.indexOf(t) >= 0 ? 1 : 0; i + tw.length <= ws.length; i++) {
+            if (tw.every(function (w, j) { return norm(ws[i + j]).replace(/[^a-z0-9]/g, '') === w; })) { ws.splice(i, tw.length); i--; }
+          }
+        });
+        while (ws.length > 1 && CONECTIVOS.concat(['ao', 'no', 'na', '&']).indexOf(norm(ws[ws.length - 1])) >= 0) ws.pop();
+        sug = ws.length ? ws.join(' ') : base;
+      }
+      if (sug && norm(sug) !== n) html += '<div class="res-sugestao"><small>' + (real ? 'Nome real informado' : 'Sugestão de nome') + '</small><strong>' + esc(sug) + '</strong></div>';
+      if (!real) html += '<p class="res-txt" style="margin-top:16px;">Informe o nome real da empresa no formulário para uma verificação mais precisa.</p>';
+    }
+    html += '<p class="res-nota">O verificador procura padrões comuns e não conhece todas as marcas. Se um termo apontado faz parte do nome real, usado na fachada e nos documentos, ele pode ficar.</p>';
+    res.innerHTML = html;
+
+    if (window.gtag) gtag('event', 'verificador_nome_usado', { resultado: nivel, page_path: location.pathname });
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'verificador_nome_usado', resultado: nivel, page_path: location.pathname });
+  });
+})();
+</script>

@@ -109,6 +109,10 @@
     {
       "label": "Blog",
       "url": "/blog/"
+    },
+    {
+      "label": "Ferramentas",
+      "url": "/ferramentas/"
     }
   ],
   "atendemos": [

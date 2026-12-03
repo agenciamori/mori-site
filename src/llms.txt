@@ -21,6 +21,8 @@
 ## Ferramentas
 
 - [Placa de avaliação do Google com QR code](https://agenciamori.com.br/ferramentas/placa-avaliacao-google/): Gerador gratuito de placa A5 para imprimir com o QR code de avaliação do Perfil da Empresa no Google, com as regras do Google para pedir avaliação.
+- [Calculadora de nota do Google](https://agenciamori.com.br/ferramentas/calculadora-nota-google/): Calcula quantas avaliações de 5 estrelas faltam para o Perfil da Empresa no Google chegar a uma nota e alcançar um concorrente, considerando o arredondamento da nota.
+- [Verificador do nome do perfil](https://agenciamori.com.br/ferramentas/verificador-nome-perfil-google/): Aponta termos que as diretrizes de representação do Google proíbem no nome do perfil, como bairro, serviço, slogan, telefone e horário.
 
 ## Empresa
 
